@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="520" viewBox="0 0 940 520">
+<style>
+text{font-family:Arial,Helvetica,sans-serif;fill:#1F2937}
+.title{font-size:22px;font-weight:700}
+.subtitle{font-size:13px;fill:#4B5563}
+.axis{font-size:12px;fill:#374151}
+.tick{font-size:11px;fill:#6B7280}
+.legend{font-size:12px;fill:#374151}
+.label{font-size:12px;font-weight:700}
+</style>
+<text class="title" x="40" y="42">Fabric Control-Plane Overhead</text>
+<text class="subtitle" x="40" y="66">Fabric is invoked once per RSU/epoch for summaries and once for epoch finalization, not per query.</text>
+<line x1="90" y1="410" x2="870" y2="410" stroke="#111827" stroke-width="1"/>
+<line x1="90" y1="100" x2="90" y2="410" stroke="#111827" stroke-width="1"/>
+<line x1="90" y1="410.0" x2="870" y2="410.0" stroke="#D8DEE9" stroke-width="1"/>
+<text class="tick" x="82" y="414.0" text-anchor="end">0.00ms</text>
+<line x1="90" y1="348.0" x2="870" y2="348.0" stroke="#D8DEE9" stroke-width="1"/>
+<text class="tick" x="82" y="352.0" text-anchor="end">1.00s</text>
+<line x1="90" y1="286.0" x2="870" y2="286.0" stroke="#D8DEE9" stroke-width="1"/>
+<text class="tick" x="82" y="290.0" text-anchor="end">2.00s</text>
+<line x1="90" y1="224.0" x2="870" y2="224.0" stroke="#D8DEE9" stroke-width="1"/>
+<text class="tick" x="82" y="228.0" text-anchor="end">3.00s</text>
+<line x1="90" y1="162.0" x2="870" y2="162.0" stroke="#D8DEE9" stroke-width="1"/>
+<text class="tick" x="82" y="166.0" text-anchor="end">4.00s</text>
+<line x1="90" y1="100.0" x2="870" y2="100.0" stroke="#D8DEE9" stroke-width="1"/>
+<text class="tick" x="82" y="104.0" text-anchor="end">5.00s</text>
+<text class="axis" x="35" y="255.0" transform="rotate(-90 35,255.0)" text-anchor="middle">Fabric latency</text>
+<rect x="160.0" y="280.2" width="120.0" height="129.8" fill="#7B61FF" rx="5"/>
+<text class="tick" x="220.0" y="273.2" text-anchor="middle">2.09s</text>
+<text class="axis" x="220.0" y="434" text-anchor="middle">Submit</text>
+<text class="axis" x="220.0" y="449" text-anchor="middle">AccessSummaryTx</text>
+<rect x="420.0" y="277.4" width="120.0" height="132.6" fill="#7B61FF" rx="5"/>
+<text class="tick" x="480.0" y="270.4" text-anchor="middle">2.14s</text>
+<text class="axis" x="480.0" y="434" text-anchor="middle">Finalize</text>
+<text class="axis" x="480.0" y="449" text-anchor="middle">ShardEpoch</text>
+<rect x="680.0" y="407.2" width="120.0" height="2.8" fill="#7B61FF" rx="5"/>
+<text class="tick" x="740.0" y="400.2" text-anchor="middle">45.76ms</text>
+<text class="axis" x="740.0" y="434" text-anchor="middle">GetMPath</text>
+<text class="axis" x="740.0" y="449" text-anchor="middle">Snapshot</text>
+</svg>

@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="610" viewBox="0 0 960 610">
+<style>
+text{font-family:Arial,Helvetica,sans-serif;fill:#1F2937}
+.title{font-size:22px;font-weight:700}
+.subtitle{font-size:13px;fill:#4B5563}
+.axis{font-size:12px;fill:#374151}
+.tick{font-size:11px;fill:#6B7280}
+.legend{font-size:12px;fill:#374151}
+.label{font-size:12px;font-weight:700}
+</style>
+<text class="title" x="40" y="42">K and L/K Joint Effect</text>
+<text class="subtitle" x="40" y="66">Global workload, RSU=10, alpha=0.5, lambda=0.8. X is per-RSU cache budget K.</text>
+<text class="label" x="90" y="92">served hit by K and L/K</text>
+<line x1="90" y1="440" x2="810" y2="440" stroke="#111827"/>
+<line x1="90" y1="110" x2="90" y2="440" stroke="#111827"/>
+<line x1="90" y1="440.0" x2="810" y2="440.0" stroke="#D8DEE9"/>
+<text class="tick" x="82" y="444.0" text-anchor="end">0%</text>
+<line x1="90" y1="374.0" x2="810" y2="374.0" stroke="#D8DEE9"/>
+<text class="tick" x="82" y="378.0" text-anchor="end">20%</text>
+<line x1="90" y1="308.0" x2="810" y2="308.0" stroke="#D8DEE9"/>
+<text class="tick" x="82" y="312.0" text-anchor="end">40%</text>
+<line x1="90" y1="242.0" x2="810" y2="242.0" stroke="#D8DEE9"/>
+<text class="tick" x="82" y="246.0" text-anchor="end">60%</text>
+<line x1="90" y1="176.0" x2="810" y2="176.0" stroke="#D8DEE9"/>
+<text class="tick" x="82" y="180.0" text-anchor="end">80%</text>
+<line x1="90" y1="110.0" x2="810" y2="110.0" stroke="#D8DEE9"/>
+<text class="tick" x="82" y="114.0" text-anchor="end">100%</text>
+<line x1="90.0" y1="110" x2="90.0" y2="440" stroke="#D8DEE9" stroke-opacity="0.65"/>
+<text class="tick" x="90.0" y="462" text-anchor="middle">10</text>
+<line x1="114.8" y1="110" x2="114.8" y2="440" stroke="#D8DEE9" stroke-opacity="0.65"/>
+<text class="tick" x="114.8" y="462" text-anchor="middle">20</text>
+<line x1="313.4" y1="110" x2="313.4" y2="440" stroke="#D8DEE9" stroke-opacity="0.65"/>
+<text class="tick" x="313.4" y="462" text-anchor="middle">100</text>
+<line x1="462.4" y1="110" x2="462.4" y2="440" stroke="#D8DEE9" stroke-opacity="0.65"/>
+<text class="tick" x="462.4" y="462" text-anchor="middle">160</text>
+<line x1="561.7" y1="110" x2="561.7" y2="440" stroke="#D8DEE9" stroke-opacity="0.65"/>
+<text class="tick" x="561.7" y="462" text-anchor="middle">200</text>
+<line x1="810.0" y1="110" x2="810.0" y2="440" stroke="#D8DEE9" stroke-opacity="0.65"/>
+<text class="tick" x="810.0" y="462" text-anchor="middle">300</text>
+<text class="axis" x="34" y="275.0" transform="rotate(-90 34,275.0)" text-anchor="middle">Served hit ratio</text>
+<text class="axis" x="450.0" y="494" text-anchor="middle">K cache entries per RSU</text>
+<path d="M90.0,404.8 L114.8,385.8 L313.4,313.9 L462.4,278.3 L561.7,257.3 L810.0,216.9" fill="none" stroke="#4C78A8" stroke-width="3"/>
+<circle cx="90.0" cy="404.8" r="4" fill="#4C78A8" stroke="#111827" stroke-width="0.5"/>
+<circle cx="114.8" cy="385.8" r="4" fill="#4C78A8" stroke="#111827" stroke-width="0.5"/>
+<circle cx="313.4" cy="313.9" r="4" fill="#4C78A8" stroke="#111827" stroke-width="0.5"/>
+<circle cx="462.4" cy="278.3" r="4" fill="#4C78A8" stroke="#111827" stroke-width="0.5"/>
+<circle cx="561.7" cy="257.3" r="4" fill="#4C78A8" stroke="#111827" stroke-width="0.5"/>
+<circle cx="810.0" cy="216.9" r="4" fill="#4C78A8" stroke="#111827" stroke-width="0.5"/>
+<path d="M90.0,397.7 L114.8,375.0 L313.4,285.3 L462.4,241.3 L561.7,217.4 L810.0,186.3" fill="none" stroke="#72B7B2" stroke-width="3"/>
+<circle cx="90.0" cy="397.7" r="4" fill="#72B7B2" stroke="#111827" stroke-width="0.5"/>
+<circle cx="114.8" cy="375.0" r="4" fill="#72B7B2" stroke="#111827" stroke-width="0.5"/>
+<circle cx="313.4" cy="285.3" r="4" fill="#72B7B2" stroke="#111827" stroke-width="0.5"/>
+<circle cx="462.4" cy="241.3" r="4" fill="#72B7B2" stroke="#111827" stroke-width="0.5"/>
+<circle cx="561.7" cy="217.4" r="4" fill="#72B7B2" stroke="#111827" stroke-width="0.5"/>
+<circle cx="810.0" cy="186.3" r="4" fill="#72B7B2" stroke="#111827" stroke-width="0.5"/>
+<path d="M90.0,391.8 L114.8,366.1 L313.4,260.8 L462.4,213.3 L561.7,194.0 L810.0,180.0" fill="none" stroke="#54A24B" stroke-width="3"/>
+<circle cx="90.0" cy="391.8" r="4" fill="#54A24B" stroke="#111827" stroke-width="0.5"/>
+<circle cx="114.8" cy="366.1" r="4" fill="#54A24B" stroke="#111827" stroke-width="0.5"/>
+<circle cx="313.4" cy="260.8" r="4" fill="#54A24B" stroke="#111827" stroke-width="0.5"/>
+<circle cx="462.4" cy="213.3" r="4" fill="#54A24B" stroke="#111827" stroke-width="0.5"/>
+<circle cx="561.7" cy="194.0" r="4" fill="#54A24B" stroke="#111827" stroke-width="0.5"/>
+<circle cx="810.0" cy="180.0" r="4" fill="#54A24B" stroke="#111827" stroke-width="0.5"/>
+<path d="M90.0,386.4 L114.8,358.0 L313.4,239.2 L462.4,195.4 L561.7,182.8 L810.0,179.8" fill="none" stroke="#F58518" stroke-width="3"/>
+<circle cx="90.0" cy="386.4" r="4" fill="#F58518" stroke="#111827" stroke-width="0.5"/>
+<circle cx="114.8" cy="358.0" r="4" fill="#F58518" stroke="#111827" stroke-width="0.5"/>
+<circle cx="313.4" cy="239.2" r="4" fill="#F58518" stroke="#111827" stroke-width="0.5"/>
+<circle cx="462.4" cy="195.4" r="4" fill="#F58518" stroke="#111827" stroke-width="0.5"/>
+<circle cx="561.7" cy="182.8" r="4" fill="#F58518" stroke="#111827" stroke-width="0.5"/>
+<circle cx="810.0" cy="179.8" r="4" fill="#F58518" stroke="#111827" stroke-width="0.5"/>
+<path d="M90.0,380.6 L114.8,350.6 L313.4,220.9 L462.4,186.0 L561.7,180.5 L810.0,179.8" fill="none" stroke="#E45756" stroke-width="3"/>
+<circle cx="90.0" cy="380.6" r="4" fill="#E45756" stroke="#111827" stroke-width="0.5"/>
+<circle cx="114.8" cy="350.6" r="4" fill="#E45756" stroke="#111827" stroke-width="0.5"/>
+<circle cx="313.4" cy="220.9" r="4" fill="#E45756" stroke="#111827" stroke-width="0.5"/>
+<circle cx="462.4" cy="186.0" r="4" fill="#E45756" stroke="#111827" stroke-width="0.5"/>
+<circle cx="561.7" cy="180.5" r="4" fill="#E45756" stroke="#111827" stroke-width="0.5"/>
+<circle cx="810.0" cy="179.8" r="4" fill="#E45756" stroke="#111827" stroke-width="0.5"/>
+<text class="label" x="838" y="120">L/K</text>
+<line x1="838" y1="148" x2="866" y2="148" stroke="#4C78A8" stroke-width="3"/>
+<text class="legend" x="874" y="152">1.0</text>
+<line x1="838" y1="171" x2="866" y2="171" stroke="#72B7B2" stroke-width="3"/>
+<text class="legend" x="874" y="175">1.5</text>
+<line x1="838" y1="194" x2="866" y2="194" stroke="#54A24B" stroke-width="3"/>
+<text class="legend" x="874" y="198">2.0</text>
+<line x1="838" y1="217" x2="866" y2="217" stroke="#F58518" stroke-width="3"/>
+<text class="legend" x="874" y="221">2.5</text>
+<line x1="838" y1="240" x2="866" y2="240" stroke="#E45756" stroke-width="3"/>
+<text class="legend" x="874" y="244">3.0</text>
+</svg>

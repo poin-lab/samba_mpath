@@ -1,0 +1,8 @@
+flask
+matplotlib
+numpy
+pandas
+requests
+scikit-learn
+scipy
+tqdm

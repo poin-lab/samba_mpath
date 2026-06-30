@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="540" viewBox="0 0 900 540">
+<style>
+text{font-family:Arial,Helvetica,sans-serif;fill:#1F2937}
+.title{font-size:22px;font-weight:700}
+.subtitle{font-size:13px;fill:#4B5563}
+.axis{font-size:12px;fill:#374151}
+.tick{font-size:11px;fill:#6B7280}
+.legend{font-size:12px;fill:#374151}
+.label{font-size:12px;font-weight:700}
+</style>
+<text class="title" x="40" y="42">Latency-Storage Tradeoff</text>
+<text class="subtitle" x="40" y="66">SAMBA-MPath targets low latency with storage close to lightweight metadata plus selected payloads and path pointers.</text>
+<line x1="95" y1="430" x2="815" y2="430" stroke="#111827" stroke-width="1"/>
+<line x1="95" y1="90" x2="95" y2="430" stroke="#111827" stroke-width="1"/>
+<line x1="95" y1="430.0" x2="815" y2="430.0" stroke="#D8DEE9" stroke-width="1"/>
+<text class="tick" x="87" y="434.0" text-anchor="end">0.00ms</text>
+<line x1="95" y1="362.0" x2="815" y2="362.0" stroke="#D8DEE9" stroke-width="1"/>
+<text class="tick" x="87" y="366.0" text-anchor="end">1.00ms</text>
+<line x1="95" y1="294.0" x2="815" y2="294.0" stroke="#D8DEE9" stroke-width="1"/>
+<text class="tick" x="87" y="298.0" text-anchor="end">2.00ms</text>
+<line x1="95" y1="226.0" x2="815" y2="226.0" stroke="#D8DEE9" stroke-width="1"/>
+<text class="tick" x="87" y="230.0" text-anchor="end">3.00ms</text>
+<line x1="95" y1="158.0" x2="815" y2="158.0" stroke="#D8DEE9" stroke-width="1"/>
+<text class="tick" x="87" y="162.0" text-anchor="end">4.00ms</text>
+<line x1="95" y1="90.0" x2="815" y2="90.0" stroke="#D8DEE9" stroke-width="1"/>
+<text class="tick" x="87" y="94.0" text-anchor="end">5.00ms</text>
+<text class="axis" x="40" y="260.0" transform="rotate(-90 40,260.0)" text-anchor="middle">Average latency</text>
+<text class="axis" x="455.0" y="488" text-anchor="middle">Storage ratio vs Full</text>
+<line x1="95.0" y1="90" x2="95.0" y2="430" stroke="#D8DEE9"/>
+<text class="tick" x="95.0" y="452" text-anchor="middle">0.00</text>
+<line x1="239.0" y1="90" x2="239.0" y2="430" stroke="#D8DEE9"/>
+<text class="tick" x="239.0" y="452" text-anchor="middle">0.21</text>
+<line x1="383.0" y1="90" x2="383.0" y2="430" stroke="#D8DEE9"/>
+<text class="tick" x="383.0" y="452" text-anchor="middle">0.42</text>
+<line x1="527.0" y1="90" x2="527.0" y2="430" stroke="#D8DEE9"/>
+<text class="tick" x="527.0" y="452" text-anchor="middle">0.63</text>
+<line x1="671.0" y1="90" x2="671.0" y2="430" stroke="#D8DEE9"/>
+<text class="tick" x="671.0" y="452" text-anchor="middle">0.84</text>
+<line x1="815.0" y1="90" x2="815.0" y2="430" stroke="#D8DEE9"/>
+<text class="tick" x="815.0" y="452" text-anchor="middle">1.05</text>
+<circle cx="780.7" cy="377.6" r="8" fill="#4C78A8"/>
+<text class="label" x="792.7" y="367.6">Full</text>
+<text class="tick" x="792.7" y="383.6">0.77ms, 1.000x</text>
+<circle cx="189.2" cy="161.8" r="8" fill="#F58518"/>
+<text class="label" x="201.2" y="151.8">Light</text>
+<text class="tick" x="201.2" y="167.8">3.94ms, 0.137x</text>
+<circle cx="204.0" cy="261.2" r="8" fill="#54A24B"/>
+<text class="label" x="216.0" y="251.2">SAMBA-Local</text>
+<text class="tick" x="216.0" y="267.2">2.48ms, 0.159x</text>
+<circle cx="204.2" cy="321.3" r="8" fill="#E45756"/>
+<text class="label" x="216.2" y="311.3">SAMBA-MPath</text>
+<text class="tick" x="216.2" y="327.3">1.60ms, 0.159x</text>
+</svg>

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="590" viewBox="0 0 980 590">
+<style>
+text{font-family:Arial,Helvetica,sans-serif;fill:#1F2937}
+.title{font-size:22px;font-weight:700}
+.subtitle{font-size:13px;fill:#4B5563}
+.axis{font-size:12px;fill:#374151}
+.tick{font-size:11px;fill:#6B7280}
+.legend{font-size:12px;fill:#374151}
+.label{font-size:12px;font-weight:700}
+</style>
+<text class="title" x="40" y="42">Peer Retrieval Replaces External Fetches</text>
+<text class="subtitle" x="40" y="66">SAMBA-MPath keeps local hits and converts part of the remaining IPFS/external misses into peer hits.</text>
+<line x1="85" y1="405" x2="915" y2="405" stroke="#111827"/>
+<line x1="85" y1="105" x2="85" y2="405" stroke="#111827"/>
+<line x1="85" y1="405.0" x2="915" y2="405.0" stroke="#D8DEE9"/>
+<text class="tick" x="77" y="409.0" text-anchor="end">0%</text>
+<line x1="85" y1="345.0" x2="915" y2="345.0" stroke="#D8DEE9"/>
+<text class="tick" x="77" y="349.0" text-anchor="end">20%</text>
+<line x1="85" y1="285.0" x2="915" y2="285.0" stroke="#D8DEE9"/>
+<text class="tick" x="77" y="289.0" text-anchor="end">40%</text>
+<line x1="85" y1="225.0" x2="915" y2="225.0" stroke="#D8DEE9"/>
+<text class="tick" x="77" y="229.0" text-anchor="end">60%</text>
+<line x1="85" y1="165.0" x2="915" y2="165.0" stroke="#D8DEE9"/>
+<text class="tick" x="77" y="169.0" text-anchor="end">80%</text>
+<line x1="85" y1="105.0" x2="915" y2="105.0" stroke="#D8DEE9"/>
+<text class="tick" x="77" y="109.0" text-anchor="end">100%</text>
+<text class="axis" x="30" y="255.0" transform="rotate(-90 30,255.0)" text-anchor="middle">Path ratio</text>
+<rect x="430.0" y="285.0" width="64.0" height="120.0" fill="#4C78A8" rx="2"/>
+<rect x="430.0" y="285.0" width="64.0" height="0.0" fill="#54A24B" rx="2"/>
+<rect x="430.0" y="105.0" width="64.0" height="180.0" fill="#E45756" rx="2"/>
+<text class="tick" x="462.0" y="427" text-anchor="middle">Local</text>
+<rect x="506.0" y="285.0" width="64.0" height="120.0" fill="#4C78A8" rx="2"/>
+<rect x="506.0" y="177.0" width="64.0" height="108.0" fill="#54A24B" rx="2"/>
+<rect x="506.0" y="105.0" width="64.0" height="72.0" fill="#E45756" rx="2"/>
+<text class="tick" x="538.0" y="427" text-anchor="middle">MPath</text>
+<text class="label" x="500.0" y="450" text-anchor="middle">H=0.4</text>
+<rect x="695" y="90" width="13" height="13" fill="#4C78A8"/>
+<text class="legend" x="715" y="101">Local</text>
+<rect x="695" y="112" width="13" height="13" fill="#54A24B"/>
+<text class="legend" x="715" y="123">Peer</text>
+<rect x="695" y="134" width="13" height="13" fill="#E45756"/>
+<text class="legend" x="715" y="145">External/IPFS</text>
+<text class="subtitle" x="85" y="493">Latency effect:</text>
+<text class="axis" x="85" y="515">H=0.4: external 60% -&gt; 24%, peer 36%, avg 2.48ms -&gt; 1.60ms (1.55x)</text>
+</svg>

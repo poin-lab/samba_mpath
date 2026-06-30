@@ -1,0 +1,5 @@
+method,local_hit_ratio,peer_hit_ratio,external_fetch_ratio,storage_ratio_vs_full
+Full,1.0,0.0,0.0,1.0
+Light,0.0,0.0,1.0,0.1374230254470755
+SAMBA-Local,0.282,0.0,0.718,0.22368072290236796
+SAMBA-MPath,0.282,0.5226,0.1954,0.22401149343210602

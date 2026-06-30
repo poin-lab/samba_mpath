@@ -1,0 +1,22 @@
+OrdererOrgs:
+  - Name: Orderer
+    Domain: samba.com
+    EnableNodeOUs: true
+    Specs:
+      - Hostname: orderer
+        SANS:
+          - localhost
+          - 127.0.0.1
+          - orderer.samba.com
+
+PeerOrgs:
+  - Name: Shard1
+    Domain: shard1.samba.com
+    EnableNodeOUs: true
+    Template:
+      Count: 3    # RSU1, RSU2, RSU3
+      SANS:
+        - localhost
+        - 127.0.0.1
+    Users:
+      Count: 3    # 실험용 클라이언트 (RSU당 1개)

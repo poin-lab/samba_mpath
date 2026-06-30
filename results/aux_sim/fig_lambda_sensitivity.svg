@@ -1,0 +1,155 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="620" viewBox="0 0 1320 620">
+<style>
+text{font-family:Arial,Helvetica,sans-serif;fill:#1F2937}
+.title{font-size:22px;font-weight:700}
+.subtitle{font-size:13px;fill:#4B5563}
+.label{font-size:12px;font-weight:700}
+.axis{font-size:12px;fill:#374151}
+.tick{font-size:11px;fill:#6B7280}
+.legend{font-size:12px;fill:#374151}
+</style>
+<text class="title" x="40" y="42">Lambda Sensitivity of Time-Decayed Hotness</text>
+<text class="subtitle" x="40" y="66">K=100, global moving hotspot. Lines compare lambda values in G/F decay.</text>
+<text class="label" x="80" y="102">alpha=1.5, RSU=3</text>
+<line x1="80" y1="420" x2="420" y2="420" stroke="#1F2937"/>
+<line x1="80" y1="120" x2="80" y2="420" stroke="#1F2937"/>
+<line x1="80" y1="420.0" x2="420" y2="420.0" stroke="#D8DEE9"/>
+<text class="tick" x="72" y="424.0" text-anchor="end">0%</text>
+<line x1="80" y1="360.0" x2="420" y2="360.0" stroke="#D8DEE9"/>
+<text class="tick" x="72" y="364.0" text-anchor="end">20%</text>
+<line x1="80" y1="300.0" x2="420" y2="300.0" stroke="#D8DEE9"/>
+<text class="tick" x="72" y="304.0" text-anchor="end">40%</text>
+<line x1="80" y1="240.0" x2="420" y2="240.0" stroke="#D8DEE9"/>
+<text class="tick" x="72" y="244.0" text-anchor="end">60%</text>
+<line x1="80" y1="180.0" x2="420" y2="180.0" stroke="#D8DEE9"/>
+<text class="tick" x="72" y="184.0" text-anchor="end">80%</text>
+<line x1="80" y1="120.0" x2="420" y2="120.0" stroke="#D8DEE9"/>
+<text class="tick" x="72" y="124.0" text-anchor="end">100%</text>
+<line x1="80.0" y1="120" x2="80.0" y2="420" stroke="#D8DEE9" stroke-opacity="0.7"/>
+<text class="tick" x="80.0" y="440" text-anchor="middle">1</text>
+<line x1="165.0" y1="120" x2="165.0" y2="420" stroke="#D8DEE9" stroke-opacity="0.7"/>
+<text class="tick" x="165.0" y="440" text-anchor="middle">1.5</text>
+<line x1="250.0" y1="120" x2="250.0" y2="420" stroke="#D8DEE9" stroke-opacity="0.7"/>
+<text class="tick" x="250.0" y="440" text-anchor="middle">2</text>
+<line x1="335.0" y1="120" x2="335.0" y2="420" stroke="#D8DEE9" stroke-opacity="0.7"/>
+<text class="tick" x="335.0" y="440" text-anchor="middle">2.5</text>
+<line x1="420.0" y1="120" x2="420.0" y2="420" stroke="#D8DEE9" stroke-opacity="0.7"/>
+<text class="tick" x="420.0" y="440" text-anchor="middle">3</text>
+<text class="axis" x="250.0" y="468" text-anchor="middle">L / K</text>
+<text class="axis" x="25" y="270.0" transform="rotate(-90 25,270.0)" text-anchor="middle">served_hit_ratio</text>
+<path d="M80.0,169.8 L165.0,168.9 L250.0,168.7 L335.0,168.7 L420.0,168.7" fill="none" stroke="#4C78A8" stroke-width="3"/>
+<circle cx="80.0" cy="169.8" r="4" fill="#4C78A8" stroke="#111827" stroke-width="0.5"/>
+<circle cx="165.0" cy="168.9" r="4" fill="#4C78A8" stroke="#111827" stroke-width="0.5"/>
+<circle cx="250.0" cy="168.7" r="4" fill="#4C78A8" stroke="#111827" stroke-width="0.5"/>
+<circle cx="335.0" cy="168.7" r="4" fill="#4C78A8" stroke="#111827" stroke-width="0.5"/>
+<circle cx="420.0" cy="168.7" r="4" fill="#4C78A8" stroke="#111827" stroke-width="0.5"/>
+<path d="M80.0,170.1 L165.0,169.0 L250.0,168.8 L335.0,168.8 L420.0,168.8" fill="none" stroke="#54A24B" stroke-width="3"/>
+<circle cx="80.0" cy="170.1" r="4" fill="#54A24B" stroke="#111827" stroke-width="0.5"/>
+<circle cx="165.0" cy="169.0" r="4" fill="#54A24B" stroke="#111827" stroke-width="0.5"/>
+<circle cx="250.0" cy="168.8" r="4" fill="#54A24B" stroke="#111827" stroke-width="0.5"/>
+<circle cx="335.0" cy="168.8" r="4" fill="#54A24B" stroke="#111827" stroke-width="0.5"/>
+<circle cx="420.0" cy="168.8" r="4" fill="#54A24B" stroke="#111827" stroke-width="0.5"/>
+<path d="M80.0,171.3 L165.0,169.3 L250.0,168.9 L335.0,168.8 L420.0,168.8" fill="none" stroke="#E45756" stroke-width="3"/>
+<circle cx="80.0" cy="171.3" r="4" fill="#E45756" stroke="#111827" stroke-width="0.5"/>
+<circle cx="165.0" cy="169.3" r="4" fill="#E45756" stroke="#111827" stroke-width="0.5"/>
+<circle cx="250.0" cy="168.9" r="4" fill="#E45756" stroke="#111827" stroke-width="0.5"/>
+<circle cx="335.0" cy="168.8" r="4" fill="#E45756" stroke="#111827" stroke-width="0.5"/>
+<circle cx="420.0" cy="168.8" r="4" fill="#E45756" stroke="#111827" stroke-width="0.5"/>
+<text class="label" x="490" y="102">alpha=1.0, RSU=3</text>
+<line x1="490" y1="420" x2="830" y2="420" stroke="#1F2937"/>
+<line x1="490" y1="120" x2="490" y2="420" stroke="#1F2937"/>
+<line x1="490" y1="420.0" x2="830" y2="420.0" stroke="#D8DEE9"/>
+<text class="tick" x="482" y="424.0" text-anchor="end">0%</text>
+<line x1="490" y1="360.0" x2="830" y2="360.0" stroke="#D8DEE9"/>
+<text class="tick" x="482" y="364.0" text-anchor="end">20%</text>
+<line x1="490" y1="300.0" x2="830" y2="300.0" stroke="#D8DEE9"/>
+<text class="tick" x="482" y="304.0" text-anchor="end">40%</text>
+<line x1="490" y1="240.0" x2="830" y2="240.0" stroke="#D8DEE9"/>
+<text class="tick" x="482" y="244.0" text-anchor="end">60%</text>
+<line x1="490" y1="180.0" x2="830" y2="180.0" stroke="#D8DEE9"/>
+<text class="tick" x="482" y="184.0" text-anchor="end">80%</text>
+<line x1="490" y1="120.0" x2="830" y2="120.0" stroke="#D8DEE9"/>
+<text class="tick" x="482" y="124.0" text-anchor="end">100%</text>
+<line x1="490.0" y1="120" x2="490.0" y2="420" stroke="#D8DEE9" stroke-opacity="0.7"/>
+<text class="tick" x="490.0" y="440" text-anchor="middle">1</text>
+<line x1="575.0" y1="120" x2="575.0" y2="420" stroke="#D8DEE9" stroke-opacity="0.7"/>
+<text class="tick" x="575.0" y="440" text-anchor="middle">1.5</text>
+<line x1="660.0" y1="120" x2="660.0" y2="420" stroke="#D8DEE9" stroke-opacity="0.7"/>
+<text class="tick" x="660.0" y="440" text-anchor="middle">2</text>
+<line x1="745.0" y1="120" x2="745.0" y2="420" stroke="#D8DEE9" stroke-opacity="0.7"/>
+<text class="tick" x="745.0" y="440" text-anchor="middle">2.5</text>
+<line x1="830.0" y1="120" x2="830.0" y2="420" stroke="#D8DEE9" stroke-opacity="0.7"/>
+<text class="tick" x="830.0" y="440" text-anchor="middle">3</text>
+<text class="axis" x="660.0" y="468" text-anchor="middle">L / K</text>
+<text class="axis" x="435" y="270.0" transform="rotate(-90 435,270.0)" text-anchor="middle">served_hit_ratio</text>
+<path d="M490.0,211.9 L575.0,199.4 L660.0,190.8 L745.0,186.7 L830.0,183.9" fill="none" stroke="#4C78A8" stroke-width="3"/>
+<circle cx="490.0" cy="211.9" r="4" fill="#4C78A8" stroke="#111827" stroke-width="0.5"/>
+<circle cx="575.0" cy="199.4" r="4" fill="#4C78A8" stroke="#111827" stroke-width="0.5"/>
+<circle cx="660.0" cy="190.8" r="4" fill="#4C78A8" stroke="#111827" stroke-width="0.5"/>
+<circle cx="745.0" cy="186.7" r="4" fill="#4C78A8" stroke="#111827" stroke-width="0.5"/>
+<circle cx="830.0" cy="183.9" r="4" fill="#4C78A8" stroke="#111827" stroke-width="0.5"/>
+<path d="M490.0,212.1 L575.0,199.7 L660.0,191.5 L745.0,186.8 L830.0,184.0" fill="none" stroke="#54A24B" stroke-width="3"/>
+<circle cx="490.0" cy="212.1" r="4" fill="#54A24B" stroke="#111827" stroke-width="0.5"/>
+<circle cx="575.0" cy="199.7" r="4" fill="#54A24B" stroke="#111827" stroke-width="0.5"/>
+<circle cx="660.0" cy="191.5" r="4" fill="#54A24B" stroke="#111827" stroke-width="0.5"/>
+<circle cx="745.0" cy="186.8" r="4" fill="#54A24B" stroke="#111827" stroke-width="0.5"/>
+<circle cx="830.0" cy="184.0" r="4" fill="#54A24B" stroke="#111827" stroke-width="0.5"/>
+<path d="M490.0,216.2 L575.0,205.3 L660.0,196.3 L745.0,189.7 L830.0,185.4" fill="none" stroke="#E45756" stroke-width="3"/>
+<circle cx="490.0" cy="216.2" r="4" fill="#E45756" stroke="#111827" stroke-width="0.5"/>
+<circle cx="575.0" cy="205.3" r="4" fill="#E45756" stroke="#111827" stroke-width="0.5"/>
+<circle cx="660.0" cy="196.3" r="4" fill="#E45756" stroke="#111827" stroke-width="0.5"/>
+<circle cx="745.0" cy="189.7" r="4" fill="#E45756" stroke="#111827" stroke-width="0.5"/>
+<circle cx="830.0" cy="185.4" r="4" fill="#E45756" stroke="#111827" stroke-width="0.5"/>
+<text class="label" x="900" y="102">alpha=0.5, RSU=3</text>
+<line x1="900" y1="420" x2="1240" y2="420" stroke="#1F2937"/>
+<line x1="900" y1="120" x2="900" y2="420" stroke="#1F2937"/>
+<line x1="900" y1="420.0" x2="1240" y2="420.0" stroke="#D8DEE9"/>
+<text class="tick" x="892" y="424.0" text-anchor="end">0%</text>
+<line x1="900" y1="360.0" x2="1240" y2="360.0" stroke="#D8DEE9"/>
+<text class="tick" x="892" y="364.0" text-anchor="end">20%</text>
+<line x1="900" y1="300.0" x2="1240" y2="300.0" stroke="#D8DEE9"/>
+<text class="tick" x="892" y="304.0" text-anchor="end">40%</text>
+<line x1="900" y1="240.0" x2="1240" y2="240.0" stroke="#D8DEE9"/>
+<text class="tick" x="892" y="244.0" text-anchor="end">60%</text>
+<line x1="900" y1="180.0" x2="1240" y2="180.0" stroke="#D8DEE9"/>
+<text class="tick" x="892" y="184.0" text-anchor="end">80%</text>
+<line x1="900" y1="120.0" x2="1240" y2="120.0" stroke="#D8DEE9"/>
+<text class="tick" x="892" y="124.0" text-anchor="end">100%</text>
+<line x1="900.0" y1="120" x2="900.0" y2="420" stroke="#D8DEE9" stroke-opacity="0.7"/>
+<text class="tick" x="900.0" y="440" text-anchor="middle">1</text>
+<line x1="985.0" y1="120" x2="985.0" y2="420" stroke="#D8DEE9" stroke-opacity="0.7"/>
+<text class="tick" x="985.0" y="440" text-anchor="middle">1.5</text>
+<line x1="1070.0" y1="120" x2="1070.0" y2="420" stroke="#D8DEE9" stroke-opacity="0.7"/>
+<text class="tick" x="1070.0" y="440" text-anchor="middle">2</text>
+<line x1="1155.0" y1="120" x2="1155.0" y2="420" stroke="#D8DEE9" stroke-opacity="0.7"/>
+<text class="tick" x="1155.0" y="440" text-anchor="middle">2.5</text>
+<line x1="1240.0" y1="120" x2="1240.0" y2="420" stroke="#D8DEE9" stroke-opacity="0.7"/>
+<text class="tick" x="1240.0" y="440" text-anchor="middle">3</text>
+<text class="axis" x="1070.0" y="468" text-anchor="middle">L / K</text>
+<text class="axis" x="845" y="270.0" transform="rotate(-90 845,270.0)" text-anchor="middle">served_hit_ratio</text>
+<path d="M900.0,284.8 L985.0,262.1 L1070.0,240.4 L1155.0,224.6 L1240.0,213.5" fill="none" stroke="#4C78A8" stroke-width="3"/>
+<circle cx="900.0" cy="284.8" r="4" fill="#4C78A8" stroke="#111827" stroke-width="0.5"/>
+<circle cx="985.0" cy="262.1" r="4" fill="#4C78A8" stroke="#111827" stroke-width="0.5"/>
+<circle cx="1070.0" cy="240.4" r="4" fill="#4C78A8" stroke="#111827" stroke-width="0.5"/>
+<circle cx="1155.0" cy="224.6" r="4" fill="#4C78A8" stroke="#111827" stroke-width="0.5"/>
+<circle cx="1240.0" cy="213.5" r="4" fill="#4C78A8" stroke="#111827" stroke-width="0.5"/>
+<path d="M900.0,284.5 L985.0,261.7 L1070.0,240.9 L1155.0,225.4 L1240.0,213.8" fill="none" stroke="#54A24B" stroke-width="3"/>
+<circle cx="900.0" cy="284.5" r="4" fill="#54A24B" stroke="#111827" stroke-width="0.5"/>
+<circle cx="985.0" cy="261.7" r="4" fill="#54A24B" stroke="#111827" stroke-width="0.5"/>
+<circle cx="1070.0" cy="240.9" r="4" fill="#54A24B" stroke="#111827" stroke-width="0.5"/>
+<circle cx="1155.0" cy="225.4" r="4" fill="#54A24B" stroke="#111827" stroke-width="0.5"/>
+<circle cx="1240.0" cy="213.8" r="4" fill="#54A24B" stroke="#111827" stroke-width="0.5"/>
+<path d="M900.0,287.3 L985.0,268.3 L1070.0,250.6 L1155.0,233.1 L1240.0,219.3" fill="none" stroke="#E45756" stroke-width="3"/>
+<circle cx="900.0" cy="287.3" r="4" fill="#E45756" stroke="#111827" stroke-width="0.5"/>
+<circle cx="985.0" cy="268.3" r="4" fill="#E45756" stroke="#111827" stroke-width="0.5"/>
+<circle cx="1070.0" cy="250.6" r="4" fill="#E45756" stroke="#111827" stroke-width="0.5"/>
+<circle cx="1155.0" cy="233.1" r="4" fill="#E45756" stroke="#111827" stroke-width="0.5"/>
+<circle cx="1240.0" cy="219.3" r="4" fill="#E45756" stroke="#111827" stroke-width="0.5"/>
+<text class="label" x="80" y="502">lambda</text>
+<line x1="80" y1="520" x2="110" y2="520" stroke="#4C78A8" stroke-width="3"/>
+<text class="legend" x="118" y="524">0.3</text>
+<line x1="185" y1="520" x2="215" y2="520" stroke="#54A24B" stroke-width="3"/>
+<text class="legend" x="223" y="524">0.5</text>
+<line x1="290" y1="520" x2="320" y2="520" stroke="#E45756" stroke-width="3"/>
+<text class="legend" x="328" y="524">0.8</text>
+</svg>

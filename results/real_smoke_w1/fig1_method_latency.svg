@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="560" viewBox="0 0 980 560">
+<style>
+text{font-family:Arial,Helvetica,sans-serif;fill:#1F2937}
+.title{font-size:22px;font-weight:700}
+.subtitle{font-size:13px;fill:#4B5563}
+.axis{font-size:12px;fill:#374151}
+.tick{font-size:11px;fill:#6B7280}
+.legend{font-size:12px;fill:#374151}
+.label{font-size:12px;font-weight:700}
+</style>
+<text class="title" x="40" y="42">Method Latency Comparison</text>
+<text class="subtitle" x="40" y="66">Average and p95 end-to-end latency across Full, Light, SAMBA-Local, and SAMBA-MPath.</text>
+<line x1="90" y1="445" x2="910" y2="445" stroke="#111827" stroke-width="1"/>
+<line x1="90" y1="105" x2="90" y2="445" stroke="#111827" stroke-width="1"/>
+<line x1="90" y1="445.0" x2="910" y2="445.0" stroke="#D8DEE9" stroke-width="1"/>
+<text class="tick" x="82" y="449.0" text-anchor="end">0.00ms</text>
+<line x1="90" y1="377.0" x2="910" y2="377.0" stroke="#D8DEE9" stroke-width="1"/>
+<text class="tick" x="82" y="381.0" text-anchor="end">2.00ms</text>
+<line x1="90" y1="309.0" x2="910" y2="309.0" stroke="#D8DEE9" stroke-width="1"/>
+<text class="tick" x="82" y="313.0" text-anchor="end">4.00ms</text>
+<line x1="90" y1="241.0" x2="910" y2="241.0" stroke="#D8DEE9" stroke-width="1"/>
+<text class="tick" x="82" y="245.0" text-anchor="end">6.00ms</text>
+<line x1="90" y1="173.0" x2="910" y2="173.0" stroke="#D8DEE9" stroke-width="1"/>
+<text class="tick" x="82" y="177.0" text-anchor="end">8.00ms</text>
+<line x1="90" y1="105.0" x2="910" y2="105.0" stroke="#D8DEE9" stroke-width="1"/>
+<text class="tick" x="82" y="109.0" text-anchor="end">10.00ms</text>
+<text class="axis" x="35" y="275.0" transform="rotate(-90 35,275.0)" text-anchor="middle">End-to-end latency</text>
+<rect x="135.5" y="418.8" width="52" height="26.2" fill="#4C78A8" rx="4"/>
+<text class="tick" x="161.5" y="412.8" text-anchor="middle">0.77ms</text>
+<text class="tick" x="161.5" y="487" text-anchor="middle">avg</text>
+<rect x="197.5" y="407.7" width="52" height="37.3" fill="#9CA3AF" rx="4"/>
+<text class="tick" x="223.5" y="401.7" text-anchor="middle">1.10ms</text>
+<text class="tick" x="223.5" y="487" text-anchor="middle">p95</text>
+<text class="label" x="192.5" y="467" text-anchor="middle">Full</text>
+<rect x="340.5" y="310.9" width="52" height="134.1" fill="#F58518" rx="4"/>
+<text class="tick" x="366.5" y="304.9" text-anchor="middle">3.94ms</text>
+<text class="tick" x="366.5" y="487" text-anchor="middle">avg</text>
+<rect x="402.5" y="270.0" width="52" height="175.0" fill="#9CA3AF" rx="4"/>
+<text class="tick" x="428.5" y="264.0" text-anchor="middle">5.15ms</text>
+<text class="tick" x="428.5" y="487" text-anchor="middle">p95</text>
+<text class="label" x="397.5" y="467" text-anchor="middle">Light</text>
+<rect x="545.5" y="360.6" width="52" height="84.4" fill="#54A24B" rx="4"/>
+<text class="tick" x="571.5" y="354.6" text-anchor="middle">2.48ms</text>
+<text class="tick" x="571.5" y="487" text-anchor="middle">avg</text>
+<rect x="607.5" y="304.3" width="52" height="140.7" fill="#9CA3AF" rx="4"/>
+<text class="tick" x="633.5" y="298.3" text-anchor="middle">4.14ms</text>
+<text class="tick" x="633.5" y="487" text-anchor="middle">p95</text>
+<text class="label" x="602.5" y="467" text-anchor="middle">SAMBA-Local</text>
+<rect x="750.5" y="390.6" width="52" height="54.4" fill="#E45756" rx="4"/>
+<text class="tick" x="776.5" y="384.6" text-anchor="middle">1.60ms</text>
+<text class="tick" x="776.5" y="487" text-anchor="middle">avg</text>
+<rect x="812.5" y="309.1" width="52" height="135.9" fill="#9CA3AF" rx="4"/>
+<text class="tick" x="838.5" y="303.1" text-anchor="middle">4.00ms</text>
+<text class="tick" x="838.5" y="487" text-anchor="middle">p95</text>
+<text class="label" x="807.5" y="467" text-anchor="middle">SAMBA-MPath</text>
+<rect x="750" y="82" width="12" height="12" fill="#4C78A8"/>
+<text class="legend" x="768" y="93">avg</text>
+<rect x="810" y="82" width="12" height="12" fill="#9CA3AF"/>
+<text class="legend" x="828" y="93">p95</text>
+</svg>

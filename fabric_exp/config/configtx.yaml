@@ -1,0 +1,142 @@
+################################################################################
+#   SAMBA Experiment - configtx.yaml
+#   1 Shard (Shard1Org) / 3 RSU peers on Shard1Channel
+################################################################################
+
+Organizations:
+  - &OrdererOrg
+    Name: OrdererOrg
+    ID: OrdererMSP
+    MSPDir: crypto-config/ordererOrganizations/samba.com/msp
+    Policies:
+      Readers:
+        Type: Signature
+        Rule: "OR('OrdererMSP.member')"
+      Writers:
+        Type: Signature
+        Rule: "OR('OrdererMSP.member')"
+      Admins:
+        Type: Signature
+        Rule: "OR('OrdererMSP.admin')"
+    OrdererEndpoints:
+      - orderer.samba.com:7050
+
+  - &Shard1Org
+    Name: Shard1Org
+    ID: Shard1MSP
+    MSPDir: crypto-config/peerOrganizations/shard1.samba.com/msp
+    Policies:
+      Readers:
+        Type: Signature
+        Rule: "OR('Shard1MSP.admin', 'Shard1MSP.peer', 'Shard1MSP.client')"
+      Writers:
+        Type: Signature
+        Rule: "OR('Shard1MSP.admin', 'Shard1MSP.client')"
+      Admins:
+        Type: Signature
+        Rule: "OR('Shard1MSP.admin')"
+      Endorsement:
+        Type: Signature
+        Rule: "OR('Shard1MSP.peer')"
+    AnchorPeers:
+      - Host: peer0.shard1.samba.com
+        Port: 7051
+
+Capabilities:
+  Channel: &ChannelCapabilities
+    V2_0: true
+  Orderer: &OrdererCapabilities
+    V2_0: true
+  Application: &ApplicationCapabilities
+    V2_0: true
+
+Application: &ApplicationDefaults
+  Organizations:
+  Policies:
+    Readers:
+      Type: ImplicitMeta
+      Rule: "ANY Readers"
+    Writers:
+      Type: ImplicitMeta
+      Rule: "ANY Writers"
+    Admins:
+      Type: ImplicitMeta
+      Rule: "MAJORITY Admins"
+    LifecycleEndorsement:
+      Type: ImplicitMeta
+      Rule: "MAJORITY Endorsement"
+    Endorsement:
+      Type: ImplicitMeta
+      Rule: "MAJORITY Endorsement"
+  Capabilities:
+    <<: *ApplicationCapabilities
+
+Orderer: &OrdererDefaults
+  OrdererType: etcdraft
+  Addresses:
+    - orderer.samba.com:7050
+  EtcdRaft:
+    Consenters:
+      - Host: orderer.samba.com
+        Port: 7050
+        ClientTLSCert: crypto-config/ordererOrganizations/samba.com/orderers/orderer.samba.com/tls/server.crt
+        ServerTLSCert: crypto-config/ordererOrganizations/samba.com/orderers/orderer.samba.com/tls/server.crt
+  BatchTimeout: 2s
+  BatchSize:
+    MaxMessageCount: 10
+    AbsoluteMaxBytes: 99 MB
+    PreferredMaxBytes: 512 KB
+  Organizations:
+    - *OrdererOrg
+  Policies:
+    Readers:
+      Type: ImplicitMeta
+      Rule: "ANY Readers"
+    Writers:
+      Type: ImplicitMeta
+      Rule: "ANY Writers"
+    Admins:
+      Type: ImplicitMeta
+      Rule: "MAJORITY Admins"
+    BlockValidation:
+      Type: ImplicitMeta
+      Rule: "ANY Writers"
+  Capabilities:
+    <<: *OrdererCapabilities
+
+Channel: &ChannelDefaults
+  Policies:
+    Readers:
+      Type: ImplicitMeta
+      Rule: "ANY Readers"
+    Writers:
+      Type: ImplicitMeta
+      Rule: "ANY Writers"
+    Admins:
+      Type: ImplicitMeta
+      Rule: "MAJORITY Admins"
+  Capabilities:
+    <<: *ChannelCapabilities
+
+Profiles:
+  SambaOrdererGenesis:
+    <<: *ChannelDefaults
+    Orderer:
+      <<: *OrdererDefaults
+      Organizations:
+        - *OrdererOrg
+    Consortiums:
+      SambaConsortium:
+        Organizations:
+          - *Shard1Org
+
+  # peer0 = RSU1, peer1 = RSU2, peer2 = RSU3
+  Shard1Channel:
+    Consortium: SambaConsortium
+    <<: *ChannelDefaults
+    Application:
+      <<: *ApplicationDefaults
+      Organizations:
+        - *Shard1Org
+      Capabilities:
+        <<: *ApplicationCapabilities

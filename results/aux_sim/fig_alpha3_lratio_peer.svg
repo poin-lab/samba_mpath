@@ -1,0 +1,154 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="560" viewBox="0 0 1320 560">
+<style>
+text{font-family:Arial,Helvetica,sans-serif;fill:#1F2937}
+.title{font-size:22px;font-weight:700}
+.subtitle{font-size:13px;fill:#4B5563}
+.label{font-size:12px;font-weight:700}
+.axis{font-size:12px;fill:#374151}
+.tick{font-size:11px;fill:#6B7280}
+.legend{font-size:12px;fill:#374151}
+</style>
+<text class="title" x="40" y="42">Auxiliary Simulation: L/K Sensitivity Across Demand Skew</text>
+<text class="subtitle" x="40" y="66">K=100, lambda=0.8, global moving hotspot. Lines show peer-hit ratio by RSU count.</text>
+<text class="label" x="80" y="102">alpha=1.5</text>
+<line x1="80" y1="420" x2="420" y2="420" stroke="#1F2937" stroke-width="1"/>
+<line x1="80" y1="120" x2="80" y2="420" stroke="#1F2937" stroke-width="1"/>
+<line x1="80" y1="420.0" x2="420" y2="420.0" stroke="#D8DEE9"/>
+<text class="tick" x="72" y="424.0" text-anchor="end">0%</text>
+<line x1="80" y1="360.0" x2="420" y2="360.0" stroke="#D8DEE9"/>
+<text class="tick" x="72" y="364.0" text-anchor="end">20%</text>
+<line x1="80" y1="300.0" x2="420" y2="300.0" stroke="#D8DEE9"/>
+<text class="tick" x="72" y="304.0" text-anchor="end">40%</text>
+<line x1="80" y1="240.0" x2="420" y2="240.0" stroke="#D8DEE9"/>
+<text class="tick" x="72" y="244.0" text-anchor="end">60%</text>
+<line x1="80" y1="180.0" x2="420" y2="180.0" stroke="#D8DEE9"/>
+<text class="tick" x="72" y="184.0" text-anchor="end">80%</text>
+<line x1="80" y1="120.0" x2="420" y2="120.0" stroke="#D8DEE9"/>
+<text class="tick" x="72" y="124.0" text-anchor="end">100%</text>
+<line x1="80.0" y1="120" x2="80.0" y2="420" stroke="#D8DEE9" stroke-opacity="0.7"/>
+<text class="tick" x="80.0" y="440" text-anchor="middle">1</text>
+<line x1="165.0" y1="120" x2="165.0" y2="420" stroke="#D8DEE9" stroke-opacity="0.7"/>
+<text class="tick" x="165.0" y="440" text-anchor="middle">1.5</text>
+<line x1="250.0" y1="120" x2="250.0" y2="420" stroke="#D8DEE9" stroke-opacity="0.7"/>
+<text class="tick" x="250.0" y="440" text-anchor="middle">2</text>
+<line x1="335.0" y1="120" x2="335.0" y2="420" stroke="#D8DEE9" stroke-opacity="0.7"/>
+<text class="tick" x="335.0" y="440" text-anchor="middle">2.5</text>
+<line x1="420.0" y1="120" x2="420.0" y2="420" stroke="#D8DEE9" stroke-opacity="0.7"/>
+<text class="tick" x="420.0" y="440" text-anchor="middle">3</text>
+<text class="axis" x="250.0" y="470" text-anchor="middle">L / K</text>
+<text class="axis" x="22" y="270.0" transform="rotate(-90 22,270.0)" text-anchor="middle">Peer hit ratio</text>
+<path d="M80.0,254.7 L165.0,252.7 L250.0,252.3 L335.0,252.2 L420.0,252.2" fill="none" stroke="#4C78A8" stroke-width="3"/>
+<circle cx="80.0" cy="254.7" r="4" fill="#4C78A8" stroke="#111827" stroke-width="0.5"/>
+<circle cx="165.0" cy="252.7" r="4" fill="#4C78A8" stroke="#111827" stroke-width="0.5"/>
+<circle cx="250.0" cy="252.3" r="4" fill="#4C78A8" stroke="#111827" stroke-width="0.5"/>
+<circle cx="335.0" cy="252.2" r="4" fill="#4C78A8" stroke="#111827" stroke-width="0.5"/>
+<circle cx="420.0" cy="252.2" r="4" fill="#4C78A8" stroke="#111827" stroke-width="0.5"/>
+<path d="M80.0,223.5 L165.0,222.1 L250.0,221.5 L335.0,221.5 L420.0,221.5" fill="none" stroke="#54A24B" stroke-width="3"/>
+<circle cx="80.0" cy="223.5" r="4" fill="#54A24B" stroke="#111827" stroke-width="0.5"/>
+<circle cx="165.0" cy="222.1" r="4" fill="#54A24B" stroke="#111827" stroke-width="0.5"/>
+<circle cx="250.0" cy="221.5" r="4" fill="#54A24B" stroke="#111827" stroke-width="0.5"/>
+<circle cx="335.0" cy="221.5" r="4" fill="#54A24B" stroke="#111827" stroke-width="0.5"/>
+<circle cx="420.0" cy="221.5" r="4" fill="#54A24B" stroke="#111827" stroke-width="0.5"/>
+<path d="M80.0,198.7 L165.0,197.0 L250.0,196.3 L335.0,196.3 L420.0,196.3" fill="none" stroke="#E45756" stroke-width="3"/>
+<circle cx="80.0" cy="198.7" r="4" fill="#E45756" stroke="#111827" stroke-width="0.5"/>
+<circle cx="165.0" cy="197.0" r="4" fill="#E45756" stroke="#111827" stroke-width="0.5"/>
+<circle cx="250.0" cy="196.3" r="4" fill="#E45756" stroke="#111827" stroke-width="0.5"/>
+<circle cx="335.0" cy="196.3" r="4" fill="#E45756" stroke="#111827" stroke-width="0.5"/>
+<circle cx="420.0" cy="196.3" r="4" fill="#E45756" stroke="#111827" stroke-width="0.5"/>
+<text class="label" x="490" y="102">alpha=1.0</text>
+<line x1="490" y1="420" x2="830" y2="420" stroke="#1F2937" stroke-width="1"/>
+<line x1="490" y1="120" x2="490" y2="420" stroke="#1F2937" stroke-width="1"/>
+<line x1="490" y1="420.0" x2="830" y2="420.0" stroke="#D8DEE9"/>
+<text class="tick" x="482" y="424.0" text-anchor="end">0%</text>
+<line x1="490" y1="360.0" x2="830" y2="360.0" stroke="#D8DEE9"/>
+<text class="tick" x="482" y="364.0" text-anchor="end">20%</text>
+<line x1="490" y1="300.0" x2="830" y2="300.0" stroke="#D8DEE9"/>
+<text class="tick" x="482" y="304.0" text-anchor="end">40%</text>
+<line x1="490" y1="240.0" x2="830" y2="240.0" stroke="#D8DEE9"/>
+<text class="tick" x="482" y="244.0" text-anchor="end">60%</text>
+<line x1="490" y1="180.0" x2="830" y2="180.0" stroke="#D8DEE9"/>
+<text class="tick" x="482" y="184.0" text-anchor="end">80%</text>
+<line x1="490" y1="120.0" x2="830" y2="120.0" stroke="#D8DEE9"/>
+<text class="tick" x="482" y="124.0" text-anchor="end">100%</text>
+<line x1="490.0" y1="120" x2="490.0" y2="420" stroke="#D8DEE9" stroke-opacity="0.7"/>
+<text class="tick" x="490.0" y="440" text-anchor="middle">1</text>
+<line x1="575.0" y1="120" x2="575.0" y2="420" stroke="#D8DEE9" stroke-opacity="0.7"/>
+<text class="tick" x="575.0" y="440" text-anchor="middle">1.5</text>
+<line x1="660.0" y1="120" x2="660.0" y2="420" stroke="#D8DEE9" stroke-opacity="0.7"/>
+<text class="tick" x="660.0" y="440" text-anchor="middle">2</text>
+<line x1="745.0" y1="120" x2="745.0" y2="420" stroke="#D8DEE9" stroke-opacity="0.7"/>
+<text class="tick" x="745.0" y="440" text-anchor="middle">2.5</text>
+<line x1="830.0" y1="120" x2="830.0" y2="420" stroke="#D8DEE9" stroke-opacity="0.7"/>
+<text class="tick" x="830.0" y="440" text-anchor="middle">3</text>
+<text class="axis" x="660.0" y="470" text-anchor="middle">L / K</text>
+<text class="axis" x="432" y="270.0" transform="rotate(-90 432,270.0)" text-anchor="middle">Peer hit ratio</text>
+<path d="M490.0,295.6 L575.0,284.6 L660.0,275.7 L745.0,269.1 L830.0,264.8" fill="none" stroke="#4C78A8" stroke-width="3"/>
+<circle cx="490.0" cy="295.6" r="4" fill="#4C78A8" stroke="#111827" stroke-width="0.5"/>
+<circle cx="575.0" cy="284.6" r="4" fill="#4C78A8" stroke="#111827" stroke-width="0.5"/>
+<circle cx="660.0" cy="275.7" r="4" fill="#4C78A8" stroke="#111827" stroke-width="0.5"/>
+<circle cx="745.0" cy="269.1" r="4" fill="#4C78A8" stroke="#111827" stroke-width="0.5"/>
+<circle cx="830.0" cy="264.8" r="4" fill="#4C78A8" stroke="#111827" stroke-width="0.5"/>
+<path d="M490.0,274.1 L575.0,259.2 L660.0,249.9 L745.0,242.9 L830.0,237.4" fill="none" stroke="#54A24B" stroke-width="3"/>
+<circle cx="490.0" cy="274.1" r="4" fill="#54A24B" stroke="#111827" stroke-width="0.5"/>
+<circle cx="575.0" cy="259.2" r="4" fill="#54A24B" stroke="#111827" stroke-width="0.5"/>
+<circle cx="660.0" cy="249.9" r="4" fill="#54A24B" stroke="#111827" stroke-width="0.5"/>
+<circle cx="745.0" cy="242.9" r="4" fill="#54A24B" stroke="#111827" stroke-width="0.5"/>
+<circle cx="830.0" cy="237.4" r="4" fill="#54A24B" stroke="#111827" stroke-width="0.5"/>
+<path d="M490.0,254.9 L575.0,238.4 L660.0,227.8 L745.0,220.0 L830.0,213.8" fill="none" stroke="#E45756" stroke-width="3"/>
+<circle cx="490.0" cy="254.9" r="4" fill="#E45756" stroke="#111827" stroke-width="0.5"/>
+<circle cx="575.0" cy="238.4" r="4" fill="#E45756" stroke="#111827" stroke-width="0.5"/>
+<circle cx="660.0" cy="227.8" r="4" fill="#E45756" stroke="#111827" stroke-width="0.5"/>
+<circle cx="745.0" cy="220.0" r="4" fill="#E45756" stroke="#111827" stroke-width="0.5"/>
+<circle cx="830.0" cy="213.8" r="4" fill="#E45756" stroke="#111827" stroke-width="0.5"/>
+<text class="label" x="900" y="102">alpha=0.5</text>
+<line x1="900" y1="420" x2="1240" y2="420" stroke="#1F2937" stroke-width="1"/>
+<line x1="900" y1="120" x2="900" y2="420" stroke="#1F2937" stroke-width="1"/>
+<line x1="900" y1="420.0" x2="1240" y2="420.0" stroke="#D8DEE9"/>
+<text class="tick" x="892" y="424.0" text-anchor="end">0%</text>
+<line x1="900" y1="360.0" x2="1240" y2="360.0" stroke="#D8DEE9"/>
+<text class="tick" x="892" y="364.0" text-anchor="end">20%</text>
+<line x1="900" y1="300.0" x2="1240" y2="300.0" stroke="#D8DEE9"/>
+<text class="tick" x="892" y="304.0" text-anchor="end">40%</text>
+<line x1="900" y1="240.0" x2="1240" y2="240.0" stroke="#D8DEE9"/>
+<text class="tick" x="892" y="244.0" text-anchor="end">60%</text>
+<line x1="900" y1="180.0" x2="1240" y2="180.0" stroke="#D8DEE9"/>
+<text class="tick" x="892" y="184.0" text-anchor="end">80%</text>
+<line x1="900" y1="120.0" x2="1240" y2="120.0" stroke="#D8DEE9"/>
+<text class="tick" x="892" y="124.0" text-anchor="end">100%</text>
+<line x1="900.0" y1="120" x2="900.0" y2="420" stroke="#D8DEE9" stroke-opacity="0.7"/>
+<text class="tick" x="900.0" y="440" text-anchor="middle">1</text>
+<line x1="985.0" y1="120" x2="985.0" y2="420" stroke="#D8DEE9" stroke-opacity="0.7"/>
+<text class="tick" x="985.0" y="440" text-anchor="middle">1.5</text>
+<line x1="1070.0" y1="120" x2="1070.0" y2="420" stroke="#D8DEE9" stroke-opacity="0.7"/>
+<text class="tick" x="1070.0" y="440" text-anchor="middle">2</text>
+<line x1="1155.0" y1="120" x2="1155.0" y2="420" stroke="#D8DEE9" stroke-opacity="0.7"/>
+<text class="tick" x="1155.0" y="440" text-anchor="middle">2.5</text>
+<line x1="1240.0" y1="120" x2="1240.0" y2="420" stroke="#D8DEE9" stroke-opacity="0.7"/>
+<text class="tick" x="1240.0" y="440" text-anchor="middle">3</text>
+<text class="axis" x="1070.0" y="470" text-anchor="middle">L / K</text>
+<text class="axis" x="842" y="270.0" transform="rotate(-90 842,270.0)" text-anchor="middle">Peer hit ratio</text>
+<path d="M900.0,354.5 L985.0,335.5 L1070.0,317.8 L1155.0,300.3 L1240.0,286.6" fill="none" stroke="#4C78A8" stroke-width="3"/>
+<circle cx="900.0" cy="354.5" r="4" fill="#4C78A8" stroke="#111827" stroke-width="0.5"/>
+<circle cx="985.0" cy="335.5" r="4" fill="#4C78A8" stroke="#111827" stroke-width="0.5"/>
+<circle cx="1070.0" cy="317.8" r="4" fill="#4C78A8" stroke="#111827" stroke-width="0.5"/>
+<circle cx="1155.0" cy="300.3" r="4" fill="#4C78A8" stroke="#111827" stroke-width="0.5"/>
+<circle cx="1240.0" cy="286.6" r="4" fill="#4C78A8" stroke="#111827" stroke-width="0.5"/>
+<path d="M900.0,342.4 L985.0,319.3 L1070.0,299.4 L1155.0,282.2 L1240.0,267.5" fill="none" stroke="#54A24B" stroke-width="3"/>
+<circle cx="900.0" cy="342.4" r="4" fill="#54A24B" stroke="#111827" stroke-width="0.5"/>
+<circle cx="985.0" cy="319.3" r="4" fill="#54A24B" stroke="#111827" stroke-width="0.5"/>
+<circle cx="1070.0" cy="299.4" r="4" fill="#54A24B" stroke="#111827" stroke-width="0.5"/>
+<circle cx="1155.0" cy="282.2" r="4" fill="#54A24B" stroke="#111827" stroke-width="0.5"/>
+<circle cx="1240.0" cy="267.5" r="4" fill="#54A24B" stroke="#111827" stroke-width="0.5"/>
+<path d="M900.0,331.9 L985.0,305.9 L1070.0,283.6 L1155.0,263.9 L1240.0,247.3" fill="none" stroke="#E45756" stroke-width="3"/>
+<circle cx="900.0" cy="331.9" r="4" fill="#E45756" stroke="#111827" stroke-width="0.5"/>
+<circle cx="985.0" cy="305.9" r="4" fill="#E45756" stroke="#111827" stroke-width="0.5"/>
+<circle cx="1070.0" cy="283.6" r="4" fill="#E45756" stroke="#111827" stroke-width="0.5"/>
+<circle cx="1155.0" cy="263.9" r="4" fill="#E45756" stroke="#111827" stroke-width="0.5"/>
+<circle cx="1240.0" cy="247.3" r="4" fill="#E45756" stroke="#111827" stroke-width="0.5"/>
+<line x1="80" y1="500" x2="110" y2="500" stroke="#4C78A8" stroke-width="3"/>
+<text class="legend" x="118" y="504">RSU=3</text>
+<line x1="185" y1="500" x2="215" y2="500" stroke="#54A24B" stroke-width="3"/>
+<text class="legend" x="223" y="504">RSU=5</text>
+<line x1="290" y1="500" x2="320" y2="500" stroke="#E45756" stroke-width="3"/>
+<text class="legend" x="328" y="504">RSU=10</text>
+</svg>

@@ -1,0 +1,15 @@
+profile,method,path,count,avg_e2e_ms,p95_e2e_ms
+high(alpha=1.5),full,P_local,90000,0.585928,0.763821
+high(alpha=1.5),light,P_external,90000,4.087056,5.359907
+high(alpha=1.5),samba-local,P_external,67113,4.160522,5.511346
+high(alpha=1.5),samba-local,P_local,22887,0.65831,0.84913
+high(alpha=1.5),samba-mpath,P_external,23270,4.666937,6.725367
+high(alpha=1.5),samba-mpath,P_local,22887,0.626567,0.823724
+high(alpha=1.5),samba-mpath,P_peer,43843,1.198052,1.47889
+low(alpha=0.5),full,P_local,90000,0.585666,0.764
+low(alpha=0.5),light,P_external,90000,3.84294,4.800578
+low(alpha=0.5),samba-local,P_external,82608,3.86876,4.782534
+low(alpha=0.5),samba-local,P_local,7392,0.661081,0.828624
+low(alpha=0.5),samba-mpath,P_external,71891,3.926005,4.837843
+low(alpha=0.5),samba-mpath,P_local,7392,0.659001,0.833909
+low(alpha=0.5),samba-mpath,P_peer,10717,1.258667,1.508291

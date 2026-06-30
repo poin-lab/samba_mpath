@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Fabric generated artifacts
+fabric_exp/bin/
+fabric_exp/crypto-config/
+fabric_exp/channel-artifacts/
+fabric_exp/system-genesis-block/
+fabric_exp/chaincode/samba_cc/vendor/
+fabric_exp/chaincode/samba_cc/samba_cc
+
+# IPFS and Docker data
+fabric_exp/ipfs/data/
+fabric_exp/ipfs/export/
+ipfs/data/
+ipfs/export/
+
+# Generated experiment output
+fabric_exp/results*/
+fabric_exp/poster_outputs/
+fabric_exp/.poster_deps/
+app/results/
+app/plots/
+sim_output_basic/
+
+# Archives and binaries
+*.tar.gz
+*.zip
+*.bin
+
+# OS/editor
+.DS_Store
+.idea/
+.vscode/
